@@ -1,14 +1,14 @@
-# ATLAS-AI-IDE
+# Nexus-AI-IDE
 
-**Atlas** is a senior-grade, AI-powered web IDE designed for professional developers. It combines a production-quality code editor with intelligent AI agents, secure in-browser execution, real-time collaboration, and first-class GitHub workflows — delivered as a modern SaaS platform.
+**Nexus** is a senior-grade, AI-powered web IDE designed for professional developers. It combines a production-quality code editor with intelligent AI agents, secure in-browser execution, real-time collaboration, and first-class GitHub workflows — delivered as a modern SaaS platform.
 
-> **Positioning:** Atlas is built for engineers who value correctness, performance, and observability. It emphasizes systems-level rigor over gimmicks.
+> **Positioning:** Nexus is built for engineers who value correctness, performance, and observability. It emphasizes systems-level rigor over gimmicks.
 
 ---
 
 ## Overview
 
-Atlas enables developers to write, edit, execute, and manage code directly in the browser with AI assistance that understands context, project structure, and intent. AI agents perform safe file operations, suggest targeted edits, and automate repetitive tasks while preserving developer control.
+Nexus enables developers to write, edit, execute, and manage code directly in the browser with AI assistance that understands context, project structure, and intent. AI agents perform safe file operations, suggest targeted edits, and automate repetitive tasks while preserving developer control.
 
 The platform integrates a professional editor experience, background job orchestration, real-time synchronization, and secure execution to support serious development workflows.
 
@@ -47,7 +47,7 @@ The platform integrates a professional editor experience, background job orchest
 
 ## Architecture
 
-Atlas is designed with clear separation of concerns and production constraints in mind:
+Nexus is designed with clear separation of concerns and production constraints in mind:
 
 - **Frontend:** Next.js 16, TypeScript, CodeMirror 6  
 - **AI Layer:** Claude-powered agents with constrained tool access  
@@ -108,4 +108,4 @@ Built and maintained by **Rohan Naidu**.
 
 ---
 
-> *Atlas — an AI IDE engineered with the discipline of systems software and the ergonomics of modern developer tools.*
+> *Nexus — an AI IDE engineered with the discipline of systems software and the ergonomics of modern developer tools.*
